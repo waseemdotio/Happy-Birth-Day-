@@ -260,7 +260,8 @@ function tick(){
 // QR gate: scanning the code opens this same page with #gift, which skips the popup
 const gate = document.getElementById("gate");
 function closeGate(){ gate.classList.add("gone"); setTimeout(()=>gate.remove(), 600); }
-if(location.hash === "#gift"){ gate.remove(); }
+const isPhone = matchMedia("(pointer:coarse)").matches && Math.min(screen.width, screen.height) <= 900;
+if(location.hash === "#gift" || /gift/.test(location.href) || isPhone){ gate.remove(); }
 else{
   const PUBLIC_URL = ""; // online (hosted) page link; agar khali ho to current page ka link use hota hai
   const link = (PUBLIC_URL || location.href.split("#")[0]) + "#gift";
