@@ -6,16 +6,16 @@
 <title>Happy Birthday Malika</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--rose:#ff5c8a;--rose2:#e8447a;--gold:#ffc65c;--teal:#2ec4b6;--teal2:#1c9f94;--cream:#fff4e6;--text:#fff4e6;
+:root{--rose:#9d3cc4;--rose2:#e8447a;--gold:#ffc65c;--teal:#2ec4b6;--teal2:#1c9f94;--cream:#fff4e6;--text:#fff4e6;
 color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{height:100%;margin:0;color:var(--text);font-family:Nunito,system-ui,sans-serif;overflow:hidden;
-background:radial-gradient(ellipse 70% 50% at 15% 10%,rgba(255,92,138,.45),transparent 70%),radial-gradient(ellipse 70% 50% at 90% 95%,rgba(46,196,182,.35),transparent 70%),linear-gradient(165deg,#170a3a 0%,#3d1263 45%,#8e1f6a 80%,#d9475f 120%)}
+background:radial-gradient(ellipse 70% 50% at 15% 8%,rgba(255,255,255,.45),transparent 70%),radial-gradient(ellipse 70% 50% at 90% 95%,rgba(255,214,102,.40),transparent 70%),linear-gradient(165deg,#ffb3d9 0%,#ff7fbf 38%,#e56bd0 72%,#b583ff 110%)}
 .bokeh{position:fixed;bottom:-60px;border-radius:50%;filter:blur(2px);opacity:0;animation:rise linear infinite}
 @keyframes rise{10%{opacity:.35}90%{opacity:.25}100%{transform:translateY(-115vh);opacity:0}}
 .scene{min-height:100%;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:0 16px;box-sizing:border-box;position:relative}
 h1{display:block;position:relative;z-index:10;width:100%;margin:0;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;line-height:1.05;opacity:0;transform:translateY(-14px);transition:opacity .9s .9s,transform .9s .9s;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-h1 small{display:block;font-size:clamp(1.2rem,5.5vw,1.8rem);color:var(--gold)}
+h1 small{display:block;font-size:clamp(1.2rem,5.5vw,1.8rem);color:#fff8dc;text-shadow:0 2px 10px rgba(110,20,110,.75)}
 h1 b{display:block;font-size:clamp(2.2rem,10vw,3.6rem);color:#fff;font-weight:600}
 .open h1{opacity:1;transform:none}
 .stage{position:relative;z-index:2;width:min(360px,94vw);height:clamp(250px,48svh,440px);flex:0 1 auto;}
@@ -36,7 +36,7 @@ background:linear-gradient(90deg,transparent 41%,var(--gold) 41%,var(--gold) 59%
 .lidp{position:absolute;left:0;top:0;transform-style:preserve-3d;transform:translate3d(0,-90px,-95px) rotateX(0deg);transition:transform 1s cubic-bezier(.3,1.3,.5,1)}
 .open .lidp{transform:translate3d(0,-90px,-95px) rotateX(112deg)}
 .lid{position:absolute;left:-97px;top:0;width:194px;height:194px;transform-origin:50% 0;transform:rotateX(90deg);border-radius:4px;
-background:linear-gradient(90deg,transparent 41%,var(--gold) 41%,var(--gold) 59%,transparent 59%),linear-gradient(0deg,transparent 41%,var(--gold) 41%,var(--gold) 59%,transparent 59%),#d9456b}
+background:linear-gradient(90deg,transparent 41%,var(--gold) 41%,var(--gold) 59%,transparent 59%),linear-gradient(0deg,transparent 41%,var(--gold) 41%,var(--gold) 59%,transparent 59%),#7f2aa3}
 .bottom{position:relative;display:flex;justify-content:center}
 .hint,.wish{margin:0;max-width:30ch;font-size:1rem;line-height:1.5;min-height:4.2em;display:flex;align-items:center;justify-content:center}
 .wish{position:absolute;opacity:0;transition:opacity 1s 2.4s}
@@ -127,7 +127,7 @@ h1 b{line-height:1.1}
 
 /* QR gate */
 #gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;
-  background:rgba(23,10,58,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:opacity .5s}
+  background:rgba(150,30,110,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:opacity .5s}
 #gate.gone{opacity:0;pointer-events:none}
 .gcard{width:min(340px,100%);padding:24px 20px 20px;border-radius:22px;text-align:center;
   background:linear-gradient(160deg,#4a1a73,#8e1f6a);border:1px solid rgba(255,198,92,.5);box-shadow:0 20px 60px rgba(0,0,0,.55)}
@@ -138,6 +138,34 @@ h1 b{line-height:1.1}
 #qrnote{margin:12px 0 0;font-size:.8rem;opacity:.8;word-break:break-all}
 #skip{margin-top:12px;background:none;border:1px solid rgba(255,244,230,.4);color:var(--cream);font:inherit;font-size:.85rem;
   padding:8px 16px;border-radius:999px;cursor:pointer}
+</style>
+<style id="extras">
+/* ---- bottom scrolling bar (like the "Contact Us" bar of home.html) ---- */
+.ticker{position:fixed;left:0;right:0;bottom:0;z-index:60;height:36px;overflow:hidden;display:flex;align-items:center;
+  padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:content-box;
+  background:linear-gradient(90deg,rgba(74,26,115,.92),rgba(142,31,106,.92));border-top:2px solid rgba(255,198,92,.85);
+  box-shadow:0 -6px 18px rgba(0,0,0,.35);pointer-events:none}
+.ticker-track{display:flex;flex:none;white-space:nowrap;will-change:transform;animation:tickerMove 22s linear infinite}
+.ticker-track span{flex:none;padding:0 28px;font-weight:700;letter-spacing:.5px;font-size:1rem;color:#ffe9a8;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+@keyframes tickerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.scene{padding-bottom:calc(46px + env(safe-area-inset-bottom,0px)) !important}
+
+/* ---- hearts that follow the mouse pointer / finger ---- */
+#hearts{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden}
+.heart{position:absolute;line-height:1;user-select:none;will-change:transform,opacity;animation:heartUp var(--d,1.4s) ease-out forwards}
+@keyframes heartUp{
+  0%{opacity:1;transform:translate(-50%,-50%) scale(.4) rotate(0)}
+  15%{opacity:1;transform:translate(-50%,-70%) scale(1) rotate(var(--r,0deg))}
+  100%{opacity:0;transform:translate(calc(-50% + var(--x,0px)),calc(-50% - 110px)) scale(.6) rotate(var(--r,0deg))}}
+
+/* ---- picture moves like the pictures of home.html: slow swing, and it shakes when touched ---- */
+.open .photo{pointer-events:auto;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){
+  .photo{transform-origin:50% 0;animation:photoSwing 3.2s ease-in-out infinite}
+  .photo.rattle{animation:photoRattle .12s linear infinite}
+}
+@keyframes photoSwing{0%,100%{rotate:-5deg}50%{rotate:5deg}}
+@keyframes photoRattle{0%{translate:0 0;rotate:-2deg}25%{translate:3px 2px;rotate:2deg}50%{translate:-3px -1px;rotate:-1deg}75%{translate:2px -2px;rotate:2deg}100%{translate:0 0;rotate:-2deg}}
 </style>
 </head>
 <body>
@@ -289,7 +317,7 @@ function playMelody(){
   const AC = window.AudioContext || window.webkitAudioContext;
   if(!AC) return;
   actx = new AC();
-  master = actx.createGain(); master.gain.value = .65; master.connect(actx.destination);
+  master = actx.createGain(); master.gain.setValueAtTime(.18, actx.currentTime); master.gain.linearRampToValueAtTime(.7, actx.currentTime + 4); master.connect(actx.destination);   // quiet while the voice speaks, then louder
   let t = actx.currentTime + .15; const beat = .5;
   TUNE.forEach(([n,b])=>{
     const d = b*beat;
@@ -303,16 +331,44 @@ function playMelody(){
     t += d;
   });
 }
-function speakWish(){
-  if(!("speechSynthesis" in window)) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance("Happy birthday to " + NAME + "!");
-  u.lang = "en-US"; u.rate = .9; u.pitch = 1.25; u.volume = 1;
-  const v = speechSynthesis.getVoices().find(v=>/en/i.test(v.lang) && /female|zira|samantha|google us/i.test(v.name));
-  if(v) u.voice = v;
-  speechSynthesis.speak(u);
+let wishTimer = null, capTimer = null;
+function showCaption(on){
+  let c = document.getElementById("wishCap");
+  if(!c){
+    c = document.createElement("div"); c.id = "wishCap";
+    c.style.cssText = "position:fixed;left:50%;bottom:calc(54px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) scale(.9);z-index:70;max-width:90vw;padding:8px 18px;border-radius:999px;font-weight:700;font-size:1rem;text-align:center;color:#2b0f4a;background:linear-gradient(135deg,#ffe9a8,#ffc65c);box-shadow:0 8px 22px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s";
+    c.textContent = "\u{1F389} Happy Birthday to " + NAME + "! \u{1F389}";
+    document.body.appendChild(c);
+  }
+  c.style.opacity = on ? "1" : "0";
+  c.style.transform = "translateX(-50%) scale(" + (on ? 1 : .9) + ")";
 }
+function pickVoice(){
+  const vs = (window.speechSynthesis && speechSynthesis.getVoices()) || [];
+  const en = vs.filter(v=>/^en/i.test(v.lang));
+  return en.find(v=>/female|zira|samantha|aria|jenny|google us/i.test(v.name)) || en[0] || null;
+}
+function sayWish(){
+  if(!("speechSynthesis" in window)) return;
+  try{
+    speechSynthesis.cancel(); speechSynthesis.resume();
+    const u = new SpeechSynthesisUtterance("Happy birthday to " + NAME + "!");
+    u.lang = "en-US"; u.rate = .88; u.pitch = 1.2; u.volume = 1;
+    const v = pickVoice(); if(v){ u.voice = v; u.lang = v.lang; }
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function speakWish(){
+  showCaption(true);                       // the same words are also shown on the screen
+  sayWish();                               // spoken at once, together with the music
+  clearTimeout(wishTimer); clearTimeout(capTimer);
+  const secs = TUNE.reduce((t,n)=>t+n[1],0) * .5;
+  wishTimer = setTimeout(()=>{ if(document.body.classList.contains("open")) sayWish(); }, secs * 1000 + 300);   // once more when the song ends
+  capTimer  = setTimeout(()=>showCaption(false), 6000);
+}
+if("speechSynthesis" in window){ speechSynthesis.onvoiceschanged = function(){}; speechSynthesis.getVoices(); }
 function stopSound(){
+  clearTimeout(wishTimer); clearTimeout(capTimer); showCaption(false);
   if("speechSynthesis" in window) speechSynthesis.cancel();
   if(actx){ try{ master.gain.setTargetAtTime(0,actx.currentTime,.05); const c = actx; setTimeout(()=>c.close(),300);}catch(e){} actx = null; }
 }
@@ -328,6 +384,84 @@ hit.addEventListener("click", ()=>{
   if(open){ playMelody(); speakWish(); }
   if(open && !matchMedia("(prefers-reduced-motion: reduce)").matches){ burstFlowers(); setTimeout(burst, 500); }
 });
+</script>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
+<div id="hearts"></div>
+<script>
+/* 1) Moving browser-tab title (same effect as home.html: the text slides in, then slides out) */
+(function(){
+  var rev = "fwd", speed = 100;
+  var msg = "   | ..::HAPPY BIRTHDAY " + NAME.toUpperCase() + "::.. |";
+  var le = msg.length;
+  function titlebar(pos){
+    if (rev === "fwd") {
+      if (pos < le) { pos++; document.title = msg.substr(0, pos); }
+      else { rev = "bwd"; }
+    } else {
+      if (pos > 0) { pos--; document.title = msg.substr(le - pos, le); }
+      else { rev = "fwd"; }
+    }
+    setTimeout(function(){ titlebar(pos); }, speed);
+  }
+  titlebar(0);
+})();
+
+/* 2) bottom scrolling bar */
+(function(){
+  var text = "\u{1F382} Happy Birthday " + NAME + " \u{1F382} \u2665 \u{1F381} ";
+  var track = document.getElementById("tickerTrack");
+  var one = "";
+  for (var i = 0; i < 4; i++) { one += '<span>' + text.replace(/&/g,"&amp;").replace(/</g,"&lt;") + '</span>'; }
+  track.innerHTML = one + one;          // two equal halves = endless loop
+})();
+
+/* 3) hearts under the mouse pointer (and under the finger on a phone) */
+(function(){
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { return; }
+  var box = document.getElementById("hearts");
+  var colors = ["#ff4d6d","#ff758f","#ff9ebb","#ffd166","#ff5fa2","#e63946"];
+  var last = 0, lastX = -100, lastY = -100;
+  function spawn(x, y) {
+    var h = document.createElement("span");
+    h.className = "heart";
+    h.textContent = "\u2665";
+    h.style.left = x + "px";
+    h.style.top = y + "px";
+    h.style.fontSize = (12 + Math.random() * 16) + "px";
+    h.style.color = colors[(Math.random() * colors.length) | 0];
+    h.style.setProperty("--x", ((Math.random() - .5) * 60) + "px");
+    h.style.setProperty("--r", ((Math.random() - .5) * 50) + "deg");
+    h.style.setProperty("--d", (1.1 + Math.random() * .8) + "s");
+    box.appendChild(h);
+    setTimeout(function(){ if (h.parentNode) { h.parentNode.removeChild(h); } }, 2100);
+  }
+  function move(x, y) {
+    var now = Date.now();
+    if (now - last < 45) { return; }
+    if (Math.abs(x - lastX) + Math.abs(y - lastY) < 8) { return; }
+    last = now; lastX = x; lastY = y;
+    spawn(x, y);
+  }
+  addEventListener("mousemove", function(e){ move(e.clientX, e.clientY); }, {passive:true});
+  addEventListener("touchmove", function(e){ var t = e.touches[0]; if (t) { move(t.clientX, t.clientY); } }, {passive:true});
+  addEventListener("touchstart", function(e){ var t = e.touches[0]; if (t) { for (var i = 0; i < 3; i++) { spawn(t.clientX, t.clientY); } } }, {passive:true});
+  addEventListener("click", function(e){ for (var i = 0; i < 4; i++) { spawn(e.clientX, e.clientY); } });
+})();
+
+/* 4) the picture shakes while the pointer is on it (touch: for a moment) */
+(function(){
+  var p = document.querySelector(".photo");
+  if (!p) { return; }
+  var t = null;
+  p.addEventListener("mouseenter", function(){ p.classList.add("rattle"); });
+  p.addEventListener("mouseleave", function(){ p.classList.remove("rattle"); });
+  p.addEventListener("touchstart", function(){
+    p.classList.add("rattle"); clearTimeout(t);
+    t = setTimeout(function(){ p.classList.remove("rattle"); }, 700);
+  }, {passive:true});
+})();
 </script>
 </body>
 </html>
